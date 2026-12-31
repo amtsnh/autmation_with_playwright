@@ -12,3 +12,10 @@ test('login with valid credentials', async ({ page }) => {
     await loginpage.password.fill('admin123');
     await loginpage.loginbutton.click();
 });
+    await loginpage.username.fill('Admin');
+    await loginpage.password.fill('admin123');
+    await loginpage.loginbutton.click();
+
+        await loginpage.username.fill('Admin');
+    await loginpage.password.fill('admin123');
+    await loginpage.loginbutton.click();
